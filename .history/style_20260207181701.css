@@ -1,0 +1,172 @@
+* {
+    box-sizing: border-box;
+}
+
+body {
+    font-family: "montserrat", sans-serif;
+    margin: 0;
+}
+
+.header {
+    background-color: rgb(226, 28, 28);
+    height: 150px;
+    display: flex;
+    position: relative;
+}
+
+img {
+    width: 60px;
+    height: 60px;
+}
+
+H1 {
+    color: azure;
+}
+
+.one {
+    position: absolute;
+    display: flex;
+    gap: 20px;
+    left: 40px;
+    top: 20px;
+}
+
+.two {
+    position: absolute;
+    right: 500px;
+    top: 40px;
+}
+
+input {
+    padding: 16px;
+    width: 430px;
+    border-radius: 8px;
+
+}
+
+.two i {
+    transform: translateX(435px);
+
+    background-color: rgb(230, 125, 125);
+    padding: 15px;
+    padding-bottom: 17px;
+    padding-right: 20px;
+    color: rgb(0, 0, 0);
+    border-radius: 6px;
+}
+
+.thri {
+    position: absolute;
+    right: 20px;
+    top: 50px;
+    display: flex;
+    gap: 30px;
+
+}
+
+.thri i {
+    color: white;
+    font-size: 200%;
+    font-weight: 900;
+
+}
+
+.I1,
+.I2,
+.I3 {
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+}
+
+.I3 {
+    display: flex;
+    flex-direction: column;
+}
+
+a {
+    color: #fff;
+    text-decoration: none;
+    top: 100px;
+    right: 30px;
+}
+
+.header2 {
+    position: relative;
+    display: flex;
+    background-color: rgb(254, 255, 255);
+    width: 90%;
+    height: 100px;
+    margin: auto;
+    border-radius: 8px;
+    box-shadow: 2px 2px 8px gray;
+    position: sticky;
+    top: 18px;
+}
+
+ul {
+    list-style: none;
+    display: flex;
+    text-decoration: none;
+    gap: 80px;
+    background-color: rgb(255, 255, 255);
+    padding: 40px;
+    margin-top: 1px;
+    font-family: 'playfair display', serif;
+
+}
+
+.loca {
+
+    padding: 30px;
+
+}
+
+.header2 a {
+    color: black;
+}
+
+.ACT {
+    background-color: rgb(235, 188, 183);
+    padding: 38px;
+    padding-right: 120px;
+}
+
+#Orange {
+    background-color: rgb(240, 182, 23);
+    padding: 8px;
+    border-radius: 19px;
+}
+
+#red {
+    background-color: rgb(223, 15, 0);
+    padding: 8px;
+    border-radius: 19px;
+}
+
+.bag {
+    background-color: aqua;
+    width: 90%;
+    height: 500px;
+    margin: auto;
+    margin-top: 10px;
+    border-radius: 8px;
+    background-image: url(bag.png);
+    background-position: center;
+    background-repeat: no-repeat;
+    background-size: cover;
+}
+
+a :hover {
+    transform: scale(1.1);
+    transition: 0.5s;
+}
+
+table {
+    width: 100%;
+    border-radius: 8px;
+}
+
+.listp{
+    width: ;
+}

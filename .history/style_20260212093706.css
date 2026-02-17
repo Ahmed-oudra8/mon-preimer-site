@@ -1,0 +1,258 @@
+* {
+    box-sizing: border-box;
+}
+
+body {
+     
+    margin: 0;
+}
+
+.header {
+    background-color: rgb(226, 28, 28);
+    height: 150px;
+    display: flex;
+    position: relative;
+    top: 18px;
+    margin: 0;
+}
+
+
+
+.one img  {
+width: 300px;
+height: 130px;
+top: 10px ;
+padding-left: 10px;
+}
+
+.two {
+    position: absolute;
+    right: 500px;
+    top: 40px;
+}
+
+input {
+    padding: 16px;
+    width: 430px;
+    border-radius: 8px;
+    border: none;
+
+}
+
+.two i {
+    transform: translateX(435px);
+
+    background-color: rgb(230, 125, 125);
+    padding: 15px;
+    padding-bottom: 17px;
+    padding-right: 20px;
+    color: rgb(0, 0, 0);
+    border-radius:  0px 0px 6px 6px;
+}
+
+.thri {
+    position: absolute;
+    right: 20px;
+    top: 50px;
+    display: flex;
+    gap: 30px;
+
+}
+
+.thri i {
+    color: white;
+    font-size: 150%;
+    font-weight: 900;
+    border: 1px solid #fff;
+    padding: 10px;
+    border-radius: 100px;
+
+}
+
+.I1,
+.I2,
+.I3 {
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+    align-items: center;
+}
+
+.I3 {
+    display: flex;
+    flex-direction: column;
+}
+
+a {
+    color: #fff;
+    text-decoration: none;
+    top: 100px;
+    right: 30px;
+}
+
+.header2 {
+    position: relative;
+    display: flex;
+    background-color: rgb(254, 255, 255);
+    width: 90%;
+    height: 100px;
+    margin: auto;
+    border-radius: 8px;
+    box-shadow: 2px 2px 8px gray;
+    z-index: -1;
+   
+}
+.List a {
+    col
+}
+
+   
+
+
+.loca {
+
+    padding: 20px;
+
+}
+.loca:hover{
+    background-color: yellow;
+    display: flex;
+    justify-content: end;
+}
+
+.header2 a {
+    color: black;
+}
+#proms:hover{
+    background-color: yellow;
+}
+.ACT {
+    background-color: rgb(235, 188, 183);
+    padding: 28px;
+    padding-right: 100px;
+}
+ .List a:hover{
+    background-color: yellow;
+}
+
+#Orange {
+    background-color: rgb(240, 182, 23);
+    padding: 4px;
+    border-radius: 19px;
+}
+#Orange:hover{
+    background-color: black;
+}
+
+#red {
+    background-color: rgb(223, 15, 0);
+    padding: 4px;
+    border-radius: 19px;
+}
+
+.bag {
+    background-color: aqua;
+    width: 90%;
+    height: 500px;
+    margin: auto;
+    margin-top: 10px;
+    border-radius: 8px;
+    background-image: url(bag.png);
+    background-position: center;
+    background-repeat: no-repeat;
+    background-size: cover;
+}
+
+a :hover {
+    transform: scale(1.1);
+    transition: 0.5s;
+}
+
+table {
+    width: 100%;
+    border-radius: 8px;
+}
+
+.listp{
+
+    
+    width: 90%;
+    margin: auto;
+    height: 200px;
+    display: flex;
+    position: relative;
+    gap: 40px;
+    align-items: center; 
+    left: 40px;
+}
+  .listp img{
+    width: 150px;
+    height: 150px;
+    background-color: rgb(192, 191, 191);
+    border-radius: 100px;
+    
+    align-items: center;
+    border: 4px solid #aaa2a2;
+   
+}
+.smart, .washmachine , .capteur, .laptop ,.chicha, .watsh{
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 20px;
+   
+}
+img  :hover{
+    
+    transform: scale(1.2);
+    transition: 1s;
+}
+.lespic{
+    position: relative;
+    width: 90%;
+    height: 400px;
+    margin: auto;
+    display: flex;
+}
+.p1{ position: absolute;
+    width: 49%;
+    height: 380px;
+    background-color: bisque;
+    top :10px;background-image: url(Hisense_632px_x_431px_1.png);
+}
+.p{
+    position: absolute;
+    width: 49%;
+    height: 380px;
+    background-color: bisque;
+    top :10px;
+    right:0px;
+    
+}
+.p2-1{
+    position: absolute;
+    background-color: blueviolet;
+    width: 100%;
+    height: 190px;
+    background-image: url(Ufesa_632px_x_213px.png);
+}
+.p2-2{
+   position: absolute;
+    background-color: rgb(161, 127, 192);
+    width: 100%;
+    height: 190px;
+    bottom: 0px;  
+    background-image: url(Elexia_632px_x_213px.png);
+}
+
+.listp img:hover {
+    transform: scale(1.2);
+    transition: 1s;
+}
+li a:hover{
+    background-color: yellow;
+}
+
+
+
+    

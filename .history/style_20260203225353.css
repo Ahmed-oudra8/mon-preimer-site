@@ -1,0 +1,98 @@
+*{
+    box-sizing: border-box;
+}
+body{
+    margin: 0;
+}
+.header{
+    background-color: rgb(226, 28, 28);
+    height: 150px;
+    display: flex;
+    position: relative;
+}
+img{
+    width: 60px;
+    height: 60px;
+}
+H1{
+    color: azure;
+}
+.one{
+    position: absolute;
+    display: flex;
+    gap: 20px;
+   left: 40px;
+   top: 20px;
+}
+.two{
+    position:absolute;
+    right: 500px;
+    top :40px;
+}
+input{
+    padding: 16px;
+    width: 430px;
+    border-radius: 8px;
+    
+}
+.two i {
+    transform: translateX(435px);
+    
+    background-color: rgb(230, 125, 125);
+    padding: 15px;
+    padding-bottom: 17px;
+    padding-right: 20px;
+    color: rgb(0, 0, 0);
+    border-radius: 6px;
+}
+.thri{
+    position: absolute;
+    right: 20px;
+   top: 50px;display: flex;
+   gap: 30px;
+    
+}
+.thri i { 
+    color: white;
+  font-size: 200%;
+    font-weight: 900;
+    
+}
+.I1 , .I2 , .I3{
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+}
+.I3{
+    display: flex;
+    flex-direction: column;
+}
+a{
+    color: #fff;
+    text-decoration: none; top: 100px; right: 30px;
+}
+.header2{ position: relative;
+     display: flex;
+    background-color: rgb(254, 255, 255);
+    width: 90%;
+    height: 100px;
+    margin: auto;
+    border-radius: 8px;
+    box-shadow: 2px 2px 8px gray ;
+} 
+ul{
+    list-style: none;
+    display: flex;
+    text-decoration: none;
+    gap: 20px;
+}
+.loca{
+    background-color: aquamarine;
+}
+.header2 a {
+    color: black;
+}
+.ACT{
+    background-color: aqua;
+    padding: 38px;
+}

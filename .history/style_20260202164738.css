@@ -1,0 +1,30 @@
+*{
+    box-sizing: border-box;
+}
+body{
+    margin: 0;
+}
+.header{
+    background-color: rgb(226, 28, 28);
+    height: 150px;
+    display: flex;
+    position: relative;
+}
+img{
+    width: 100px;
+    height: 100px;
+}
+H1{
+    color: azure;
+}
+.one{
+    position: absolute;
+    display: flex;
+    gap: 20px;
+    background-color: rgb(92, 158, 158);
+   left: 20px;
+   top: 20px;
+}
+.two{
+    position: relative;
+}

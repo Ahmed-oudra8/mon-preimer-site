@@ -1,0 +1,45 @@
+*{
+    box-sizing: border-box;
+}
+body{
+    margin: 0;
+}
+.header{
+    background-color: rgb(226, 28, 28);
+    height: 150px;
+    display: flex;
+    position: relative;
+}
+img{
+    width: 60px;
+    height: 60px;
+}
+H1{
+    color: azure;
+}
+.one{
+    position: absolute;
+    display: flex;
+    gap: 20px;
+   left: 40px;
+   top: 20px;
+}
+.two{
+    position:absolute;
+    right: 500px;
+    top :40px;
+}
+input{
+    padding: 16px;
+    width: 430px;
+    border-radius: 8px;
+    border: none;
+}
+.two i {
+    transform: translateX(420px);
+    
+    background-color: rgb(223, 93, 93);
+    padding: 15px;
+    padding-bottom: 17px;
+    pa
+}

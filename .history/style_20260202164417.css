@@ -1,0 +1,17 @@
+*{
+    box-sizing: border-box;
+}
+body{
+    margin: 0;
+}
+.header{
+    background-color: rgb(226, 28, 28);
+    height: 150px;
+}
+img{
+    width: 100px;
+    height: 100px;
+}
+.one{
+    display: flex;
+}
